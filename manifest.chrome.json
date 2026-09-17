@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "VOE M3U8 Catcher",
+    "version": "1.0.0",
+    "description": "Catches VOE links",
+    "permissions": [
+      "webRequest",
+      "storage"
+    ],
+    "host_permissions": [
+      "*://*.cloudwindow-route.com/*"
+    ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "action": {
+      "default_title": "VOE Catcher",
+      "default_popup": "popup.html"
+    }
+  }
+  
