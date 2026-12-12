@@ -79,7 +79,7 @@ api.webRequest.onBeforeRequest.addListener(
     {
         urls: [
             "*://*.cloudwindow-route.com/*",
-            "*://*.latencywriter-uplink.com"
+            "*://*.latencywriter-uplink.com/*"
         ],
         types: [
             "main_frame",
