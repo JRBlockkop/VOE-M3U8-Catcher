@@ -29,7 +29,8 @@ function isMatchingUrl(url) {
 
         // Match any subdomain of cloudwindow-route.com
         const correctHost =
-            hostname.endsWith(".cloudwindow-route.com");
+            hostname.endsWith(".cloudwindow-route.com") ||
+            hostname.endsWith(".latencywriter-uplink.com");
 
         // master.m3u8 must occur in the URL path
         const correctPath =
@@ -77,7 +78,8 @@ api.webRequest.onBeforeRequest.addListener(
     onRequest,
     {
         urls: [
-            "*://*.cloudwindow-route.com/*"
+            "*://*.cloudwindow-route.com/*",
+            "*://*.latencywriter-uplink.com"
         ],
         types: [
             "main_frame",
